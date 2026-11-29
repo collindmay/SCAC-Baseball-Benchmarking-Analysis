@@ -61,3 +61,22 @@ This project was developed for independent analytical and portfolio purposes. Co
 ---
 
 *Developed as an independent portfolio project, October–November 2026.*
+## Project Visualizations
+
+### Project Overview
+![Project Overview](project_overview.png)
+
+### Offensive Analysis
+![Offensive Analysis](offensive_analysis.png)
+
+### Pitching Analysis
+![Pitching Analysis](pitching_analysis.png)
+
+### Efficiency Analysis
+![Efficiency Analysis](efficiency_analysis.png)
+
+### SCAC Comparison
+![SCAC Comparison](scac_comparison.png)
+
+### Project Findings
+![Project Findings](project_findings.png)
