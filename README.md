@@ -5,6 +5,10 @@ This independent analytics project evaluates the University of the Ozarks baseba
 
 The project applies a benchmarking framework inspired by financial and business performance analysis to evaluate offensive, pitching, and defensive performance relative to historical championship-level teams.
 
+## Project Workbook
+
+[Download the Excel Analysis](SCAC%20Baseball%20-%20Efficiency.xlsx)
+
 **Project Timeline:** October 2026 – November 2026  
 **Tools:** Python, Microsoft Excel
 
